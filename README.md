@@ -34,6 +34,7 @@
 | [05-AGENTS_template(编排上下文路由)](../05-AGENTS_template(编排上下文路由).md) | 上下文与编排路由 |
 | [06-ceo_template](../06-ceo_template.md) | 总控 / 决策角色参照 |
 | [07-路由 系统导航_template](../07-路由 系统导航_template.md) | 系统导航与路由 |
+| [09_Agent开发分工体会原文口述](笔记)
 
 ### 思想演化
 
